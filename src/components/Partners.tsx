@@ -4,8 +4,15 @@ import vtmarketLogo from "../assets/partners/vtmarket.png";
 import puprimeLogo from "../assets/partners/puprime.png";
 import dupoinLogo from "../assets/partners/dupoin.png";
 import traderswaveLogo from "../assets/partners/traderswave.png";
+import tradingviewLogo from "../assets/partners/tradingview.svg";
 
 const partners = [
+  {
+    name: "TradingView",
+    url: "https://www.tradingview.com/pricing/?share_your_love=mfernandez0928",
+    color: "#131628",
+    logo: tradingviewLogo,
+  },
   {
     name: "VT Market",
     url: "https://vtm.pro/la-com/en/5Zo5ZTaX",
@@ -59,7 +66,7 @@ export default function Partners() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 max-w-5xl mx-auto">
           {partners.map((partner, i) => (
             <motion.a
               key={partner.name}

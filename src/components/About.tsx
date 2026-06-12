@@ -1,11 +1,27 @@
-import { motion } from 'framer-motion';
-import { Code2, Cpu, GraduationCap, Zap } from 'lucide-react';
+import { motion } from "framer-motion";
+import { Code2, Cpu, GraduationCap, Zap } from "lucide-react";
 
 const focusAreas = [
-  { icon: Cpu, label: 'Trading Automation', desc: 'Building intelligent automated trading systems' },
-  { icon: Code2, label: 'EA Development', desc: 'Crafting Expert Advisors for MetaTrader 5' },
-  { icon: Zap, label: 'Trading Technology', desc: 'Pushing the boundaries of trading tech' },
-  { icon: GraduationCap, label: 'Trading Education', desc: 'Empowering traders with knowledge' },
+  {
+    icon: Cpu,
+    label: "Trading Automation",
+    desc: "Building intelligent automated trading systems",
+  },
+  {
+    icon: Code2,
+    label: "EA Development",
+    desc: "Crafting Expert Advisors for MetaTrader 5",
+  },
+  {
+    icon: Zap,
+    label: "Trading Technology",
+    desc: "Pushing the boundaries of trading tech",
+  },
+  {
+    icon: GraduationCap,
+    label: "Trading Education",
+    desc: "Empowering traders with knowledge",
+  },
 ];
 
 export default function About() {
@@ -28,16 +44,19 @@ export default function About() {
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-4">
               <span className="gradient-text">FERNOVEX</span>
-              <span className="text-white"> TRADING</span>
             </h2>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              Founded by <span className="text-white font-semibold">MarkDev</span>, Fernovex Trading is dedicated to
-              building the next generation of trading automation tools. We combine deep market expertise with
-              cutting-edge technology to deliver professional-grade Expert Advisors.
+              Founded by{" "}
+              <span className="text-white font-semibold">MarkDev</span>,
+              Fernovex is dedicated to building the next generation of trading
+              automation tools. We combine deep market expertise with
+              cutting-edge technology to deliver professional-grade Expert
+              Advisors.
             </p>
             <p className="text-muted text-base leading-relaxed">
-              Our mission is to empower traders with reliable, transparent, and effective automated
-              trading solutions that work around the clock so you don't have to.
+              Our mission is to empower traders with reliable, transparent, and
+              effective automated trading solutions that work around the clock
+              so you don't have to.
             </p>
           </motion.div>
 
@@ -61,8 +80,12 @@ export default function About() {
                 <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center mb-3 group-hover:bg-primary/20 transition-colors">
                   <area.icon className="w-5 h-5 text-primary" />
                 </div>
-                <h3 className="text-sm font-semibold text-white mb-1">{area.label}</h3>
-                <p className="text-xs text-muted leading-relaxed">{area.desc}</p>
+                <h3 className="text-sm font-semibold text-white mb-1">
+                  {area.label}
+                </h3>
+                <p className="text-xs text-muted leading-relaxed">
+                  {area.desc}
+                </p>
               </motion.div>
             ))}
           </motion.div>
