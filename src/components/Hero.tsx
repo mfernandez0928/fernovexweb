@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Users } from 'lucide-react';
+import { ArrowRight, Users, AlertTriangle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import TradingChart from './TradingChart';
 
@@ -116,6 +116,30 @@ export default function Hero() {
             </motion.div>
           </motion.div>
         </div>
+                {/* Disclaimer */}
+<div className="mt-8 flex justify-center">
+  <div className="glass rounded-xl px-5 py-4 border border-yellow-500/20 max-w-2xl">
+    <div className="flex items-start gap-3">
+      <AlertTriangle className="w-5 h-5 text-yellow-500 flex-shrink-0 mt-0.5" />
+
+      <div>
+        <p className="text-xs text-yellow-500 font-semibold mb-1">
+          DISCLAIMER
+        </p>
+
+              <div className="w-full">
+                <p className="text-xs text-muted leading-relaxed text-left">
+                  1. Results may vary due to broker conditions (spread, slippage, execution, liquidity).
+                </p>
+
+                <p className="text-xs text-muted leading-relaxed text-left mt-2">
+                  2. Windows only; not compatible with Mac — purchase via desktop/laptop.
+                </p>
+              </div>
+      </div>
+    </div>
+  </div>
+</div>
       </div>
     </section>
   );

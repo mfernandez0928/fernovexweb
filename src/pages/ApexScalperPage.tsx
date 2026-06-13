@@ -1,17 +1,48 @@
-import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import {
-  ArrowLeft, Clock, Zap, Shield, BarChart3, Target,
-  Smartphone, AlertTriangle, Cpu
-} from 'lucide-react';
+  ArrowLeft,
+  Clock,
+  Zap,
+  Shield,
+  BarChart3,
+  Target,
+  Smartphone,
+  AlertTriangle,
+  Cpu,
+} from "lucide-react";
 
 const features = [
-  { icon: Zap, label: 'Precision Execution', desc: 'Ultra-fast trade execution designed to capture small price movements with minimal slippage.' },
-  { icon: Shield, label: 'Intelligent Risk Management', desc: 'Advanced risk controls including dynamic position sizing, trailing stops, and exposure limits.' },
-  { icon: BarChart3, label: 'Scalping Strategy', desc: 'Specialized algorithms designed to identify and capitalize on short-term market inefficiencies.' },
-  { icon: Smartphone, label: 'MT5 Compatible', desc: 'Built for MetaTrader 5, leveraging its advanced features for optimal performance.' },
-  { icon: Clock, label: 'Low Latency', desc: 'Optimized code for minimal processing delay between signal generation and trade execution.' },
-  { icon: Target, label: 'Multi-Pair Support', desc: 'Designed to operate across multiple currency pairs simultaneously for diversified scalping.' },
+  {
+    icon: Zap,
+    label: "Precision Execution",
+    desc: "Ultra-fast trade execution designed to capture small price movements with minimal slippage.",
+  },
+  {
+    icon: Shield,
+    label: "Intelligent Risk Management",
+    desc: "Advanced risk controls including dynamic position sizing, trailing stops, and exposure limits.",
+  },
+  {
+    icon: BarChart3,
+    label: "Scalping Strategy",
+    desc: "Specialized algorithms designed to identify and capitalize on short-term market inefficiencies.",
+  },
+  {
+    icon: Smartphone,
+    label: "MT5 Compatible",
+    desc: "Built for MetaTrader 5, leveraging its advanced features for optimal performance.",
+  },
+  {
+    icon: Clock,
+    label: "Low Latency",
+    desc: "Optimized code for minimal processing delay between signal generation and trade execution.",
+  },
+  {
+    icon: Target,
+    label: "Multi-Pair Support",
+    desc: "Designed to operate across multiple currency pairs simultaneously for diversified scalping.",
+  },
 ];
 
 export default function ApexScalperPage() {
@@ -24,7 +55,11 @@ export default function ApexScalperPage() {
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20">
         <Link
           to="/"
-          onClick={() => document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' })}
+          onClick={() =>
+            document
+              .getElementById("products")
+              ?.scrollIntoView({ behavior: "smooth" })
+          }
           className="inline-flex items-center gap-2 text-sm text-muted hover:text-primary transition-colors mb-8"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -46,8 +81,8 @@ export default function ApexScalperPage() {
           </h1>
 
           <p className="text-lg sm:text-xl text-muted max-w-3xl leading-relaxed mb-8">
-            Advanced scalping EA focused on precision execution and intelligent risk management.
-            Currently in development with an upcoming release.
+            Advanced scalping EA focused on precision execution and intelligent
+            risk management. Currently in development with an upcoming release.
           </p>
         </motion.div>
 
@@ -70,8 +105,9 @@ export default function ApexScalperPage() {
               <span className="text-sm font-semibold text-primary">60%</span>
             </div>
             <p className="text-sm text-muted">
-              Apex Scalper is actively in development. Core strategy logic is complete, with
-              risk management modules and optimization currently in progress.
+              Apex Scalper is actively in development. Core strategy logic is
+              complete, with risk management modules and optimization currently
+              in progress.
             </p>
           </div>
         </motion.div>
@@ -101,8 +137,12 @@ export default function ApexScalperPage() {
                     <feature.icon className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-sm font-semibold text-white mb-1">{feature.label}</h3>
-                    <p className="text-xs text-muted leading-relaxed">{feature.desc}</p>
+                    <h3 className="text-sm font-semibold text-white mb-1">
+                      {feature.label}
+                    </h3>
+                    <p className="text-xs text-muted leading-relaxed">
+                      {feature.desc}
+                    </p>
                   </div>
                 </div>
               </motion.div>
@@ -119,7 +159,8 @@ export default function ApexScalperPage() {
         >
           <h2 className="text-2xl font-bold text-white mb-3">Coming Soon</h2>
           <p className="text-muted mb-6 max-w-md mx-auto">
-            We're working hard to bring you Apex Scalper. Stay tuned for the release announcement.
+            We're working hard to bring you Apex Scalper. Stay tuned for the
+            release announcement.
           </p>
           <a
             href="https://traderwaves.com/?code=DED5BD46"
@@ -138,11 +179,24 @@ export default function ApexScalperPage() {
           transition={{ delay: 0.6 }}
           className="glass rounded-xl p-4 border border-yellow-500/20"
         >
-          <div className="flex items-start gap-3">
+          <div className="flex items-start gap-3 mb-3">
             <AlertTriangle className="w-5 h-5 text-yellow-500 flex-shrink-0 mt-0.5" />
             <p className="text-xs text-muted leading-relaxed">
-              Trading involves significant risk of loss. Past performance does not guarantee future results.
-              Apex Scalper is currently in development and has not yet been released.
+              A minimum capital of{" "}
+              <span className="text-white font-semibold">$300</span> is
+              recommended for optimal results. Trading involves significant risk
+              of loss. Past performance does not guarantee future results. Apex
+              Scalper is currently in development and has not yet been released.
+            </p>
+          </div>
+          <div className="ml-8 space-y-1">
+            <p className="text-xs text-yellow-500/80 font-semibold">
+              1. Results may vary due to broker conditions (spread, slippage,
+              execution, liquidity).
+            </p>
+            <p className="text-xs text-yellow-500/80 font-semibold">
+              2. Windows only; not compatible with Mac — purchase via
+              desktop/laptop.
             </p>
           </div>
         </motion.div>

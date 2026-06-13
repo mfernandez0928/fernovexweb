@@ -1,12 +1,12 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import HomePage from './pages/HomePage';
-import ApexKaratPage from './pages/ApexKaratPage';
-import ApexScalperPage from './pages/ApexScalperPage';
-import BuyApexKaratPage from './pages/BuyApexKaratPage';
-import AdminPage from './pages/AdminPage';
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import HomePage from "./pages/HomePage";
+import ApexKaratPage from "./pages/ApexKaratPage";
+import ApexScalperPage from "./pages/ApexScalperPage";
+import BuyApexKaratPage from "./pages/BuyApexKaratPage";
+import AdminPage from "./pages/AdminPage";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -18,7 +18,8 @@ function ScrollToTop() {
 
 function AppLayout() {
   const { pathname } = useLocation();
-  const isProductPage = pathname.startsWith('/products/') || pathname.startsWith('/buy/');
+  const isProductPage =
+    pathname.startsWith("/products/") || pathname.startsWith("/buy/");
 
   return (
     <div className="min-h-screen bg-bg text-white">

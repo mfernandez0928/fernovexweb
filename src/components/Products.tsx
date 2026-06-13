@@ -49,7 +49,7 @@ const products = [
       { icon: Clock, label: "Low Latency" },
       { icon: Target, label: "Multi-Pair" },
     ],
-    primaryBtn: "Buy Full Version",
+    primaryBtn: "Under Construction",
     secondaryBtn: "30-Day Free Demo",
     demoLink:
       "https://drive.google.com/file/d/1EILevUR0qoDIUcMIRms0DZpHG0Bo239H/view?usp=sharing",

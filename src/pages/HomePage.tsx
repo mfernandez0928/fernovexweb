@@ -1,9 +1,10 @@
-import Hero from '../components/Hero';
-import Ticker from '../components/Ticker';
-import Products from '../components/Products';
-import Partners from '../components/Partners';
-import About from '../components/About';
-import Contact from '../components/Contact';
+import Hero from "../components/Hero";
+import Ticker from "../components/Ticker";
+import Products from "../components/Products";
+import Partners from "../components/Partners";
+import About from "../components/About";
+import TradingDisclaimer from "../components/TradingDisclaimer";
+import Contact from "../components/Contact";
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
       <Products />
       <Partners />
       <About />
+      <TradingDisclaimer />
       <Contact />
     </>
   );

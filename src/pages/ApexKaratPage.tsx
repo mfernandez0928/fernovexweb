@@ -1,17 +1,50 @@
-import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import {
-  ArrowLeft, Star, Target, Shield, BarChart3, Clock, Smartphone,
-  CheckCircle2, Zap, TrendingUp, AlertTriangle
-} from 'lucide-react';
+  ArrowLeft,
+  Star,
+  Target,
+  Shield,
+  BarChart3,
+  Clock,
+  Smartphone,
+  CheckCircle2,
+  Zap,
+  TrendingUp,
+  AlertTriangle,
+} from "lucide-react";
 
 const features = [
-  { icon: Target, label: 'XAUUSD Focus', desc: 'Specialized for Gold trading with deep market understanding and optimized parameters.' },
-  { icon: Shield, label: 'Dynamic SL/TP', desc: 'Adaptive stop-loss and take-profit levels that adjust to market conditions in real time.' },
-  { icon: BarChart3, label: 'Breakout Strategy', desc: 'Identifies high-probability breakout opportunities using advanced price action analysis.' },
-  { icon: Clock, label: 'One Trade Per Day', desc: 'Selective approach: one quality trade per day to minimize risk and maximize opportunity.' },
-  { icon: Smartphone, label: 'MT5 Compatible', desc: 'Fully compatible with MetaTrader 5 for seamless integration with your trading setup.' },
-  { icon: Star, label: '30-Day Free Trial', desc: 'Try before you buy with a full-featured 30-day demo version at no cost.' },
+  {
+    icon: Target,
+    label: "XAUUSD Focus",
+    desc: "Specialized for Gold trading with deep market understanding and optimized parameters.",
+  },
+  {
+    icon: Shield,
+    label: "Dynamic SL/TP",
+    desc: "Adaptive stop-loss and take-profit levels that adjust to market conditions in real time.",
+  },
+  {
+    icon: BarChart3,
+    label: "Breakout Strategy",
+    desc: "Identifies high-probability breakout opportunities using advanced price action analysis.",
+  },
+  {
+    icon: Clock,
+    label: "One Trade Per Day",
+    desc: "Selective approach: one quality trade per day to minimize risk and maximize opportunity.",
+  },
+  {
+    icon: Smartphone,
+    label: "MT5 Compatible",
+    desc: "Fully compatible with MetaTrader 5 for seamless integration with your trading setup.",
+  },
+  {
+    icon: Star,
+    label: "30-Day Free Trial",
+    desc: "Try before you buy with a full-featured 30-day demo version at no cost.",
+  },
 ];
 
 export default function ApexKaratPage() {
@@ -25,7 +58,11 @@ export default function ApexKaratPage() {
         {/* Back link */}
         <Link
           to="/"
-          onClick={() => document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' })}
+          onClick={() =>
+            document
+              .getElementById("products")
+              ?.scrollIntoView({ behavior: "smooth" })
+          }
           className="inline-flex items-center gap-2 text-sm text-muted hover:text-primary transition-colors mb-8"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -48,8 +85,9 @@ export default function ApexKaratPage() {
           </h1>
 
           <p className="text-lg sm:text-xl text-muted max-w-3xl leading-relaxed mb-8">
-            Fully automated Gold (XAUUSD) trading EA for MetaTrader 5 using breakout logic,
-            dynamic SL/TP and account protection. Built for traders who demand reliability and precision.
+            Fully automated Gold (XAUUSD) trading EA for MetaTrader 5 using
+            breakout logic, dynamic SL/TP and account protection. Built for
+            traders who demand reliability and precision.
           </p>
         </motion.div>
 
@@ -61,12 +99,15 @@ export default function ApexKaratPage() {
           className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-12"
         >
           {[
-            { label: 'Instrument', value: 'XAUUSD' },
-            { label: 'Platform', value: 'MT5' },
-            { label: 'Strategy', value: 'Breakout' },
-            { label: 'Trades/Day', value: '1' },
-          ].map(item => (
-            <div key={item.label} className="glass rounded-xl p-4 text-center neon-border">
+            { label: "Instrument", value: "XAUUSD" },
+            { label: "Platform", value: "MT5" },
+            { label: "Strategy", value: "Breakout" },
+            { label: "Min. Capital", value: "$300" },
+          ].map((item) => (
+            <div
+              key={item.label}
+              className="glass rounded-xl p-4 text-center neon-border"
+            >
               <div className="text-xs text-muted mb-1">{item.label}</div>
               <div className="text-lg font-bold text-white">{item.value}</div>
             </div>
@@ -98,8 +139,12 @@ export default function ApexKaratPage() {
                     <feature.icon className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-sm font-semibold text-white mb-1">{feature.label}</h3>
-                    <p className="text-xs text-muted leading-relaxed">{feature.desc}</p>
+                    <h3 className="text-sm font-semibold text-white mb-1">
+                      {feature.label}
+                    </h3>
+                    <p className="text-xs text-muted leading-relaxed">
+                      {feature.desc}
+                    </p>
                   </div>
                 </div>
               </motion.div>
@@ -120,18 +165,38 @@ export default function ApexKaratPage() {
           </h2>
           <div className="space-y-4">
             {[
-              { step: '01', title: 'Market Analysis', desc: 'The EA continuously monitors Gold price action, identifying breakout zones and key support/resistance levels.' },
-              { step: '02', title: 'Signal Generation', desc: 'When a valid breakout is detected with confirming conditions, a trade signal is generated with dynamic SL/TP levels.' },
-              { step: '03', title: 'Trade Execution', desc: 'One trade per day is executed with precise entry, protective stop-loss, and optimized take-profit placement.' },
-              { step: '04', title: 'Account Protection', desc: 'Built-in risk management ensures capital preservation through dynamic lot sizing and drawdown limits.' },
-            ].map(item => (
+              {
+                step: "01",
+                title: "Market Analysis",
+                desc: "The EA continuously monitors Gold price action, identifying breakout zones and key support/resistance levels.",
+              },
+              {
+                step: "02",
+                title: "Signal Generation",
+                desc: "When a valid breakout is detected with confirming conditions, a trade signal is generated with dynamic SL/TP levels.",
+              },
+              {
+                step: "03",
+                title: "Trade Execution",
+                desc: "One trade per day is executed with precise entry, protective stop-loss, and optimized take-profit placement.",
+              },
+              {
+                step: "04",
+                title: "Account Protection",
+                desc: "Built-in risk management ensures capital preservation through dynamic lot sizing and drawdown limits.",
+              },
+            ].map((item) => (
               <div key={item.step} className="flex gap-4">
                 <div className="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center flex-shrink-0 text-sm font-bold text-accent">
                   {item.step}
                 </div>
                 <div>
-                  <h3 className="text-sm font-semibold text-white mb-1">{item.title}</h3>
-                  <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
+                  <h3 className="text-sm font-semibold text-white mb-1">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs text-muted leading-relaxed">
+                    {item.desc}
+                  </p>
                 </div>
               </div>
             ))}
@@ -145,12 +210,26 @@ export default function ApexKaratPage() {
           transition={{ delay: 0.6 }}
           className="glass rounded-xl p-4 border border-yellow-500/20 mb-10"
         >
-          <div className="flex items-start gap-3">
+          <div className="flex items-start gap-3 mb-3">
             <AlertTriangle className="w-5 h-5 text-yellow-500 flex-shrink-0 mt-0.5" />
             <p className="text-xs text-muted leading-relaxed">
-              Trading involves significant risk of loss. Past performance does not guarantee future results.
-              Apex Karat is a trading tool and does not guarantee profits. Use on demo accounts first to
-              evaluate performance before risking real capital.
+              A minimum capital of{" "}
+              <span className="text-white font-semibold">$300</span> is
+              recommended for optimal results. Trading involves significant risk
+              of loss. Past performance does not guarantee future results. Apex
+              Karat is a trading tool and does not guarantee profits. Use on
+              demo accounts first to evaluate performance before risking real
+              capital.
+            </p>
+          </div>
+          <div className="ml-8 space-y-1">
+            <p className="text-xs text-yellow-500/80 font-semibold">
+              1. Results may vary due to broker conditions (spread, slippage,
+              execution, liquidity).
+            </p>
+            <p className="text-xs text-yellow-500/80 font-semibold">
+              2. Windows only; not compatible with Mac — purchase via
+              desktop/laptop.
             </p>
           </div>
         </motion.div>
