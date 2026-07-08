@@ -30,7 +30,7 @@ const products = [
     primaryBtn: "Buy Full Version",
     secondaryBtn: "30-Day Free Demo",
     demoLink:
-      "https://drive.google.com/file/d/1ENq3RHNuFVn4I8mJjbmCX5SaKKHwTXjg/view?usp=drive_link",
+      "https://drive.google.com/drive/u/1/folders/1gyRvWtqDKZm_0L0uS_iV3gbV3UG70F0v",
     available: true,
   },
 
